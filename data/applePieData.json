@@ -1,0 +1,59 @@
+{
+    "recipe_name": "Classic Apple Pie",
+    "recipe_author": "Jane Doe",
+    "recipe_rating": "5/5",
+    "number_of_reviews": 200,
+    "recipe_description": "A fragrant homemade apple pie with a crispy crust and tender filling made from sweet apples and cinnamon. Perfect for cozy tea time.",
+    "ingredients": {
+        "crust": [
+            "2 1/2 cups all-purpose flour",
+            "1 cup cold unsalted butter, cut into cubes",
+            "1/4 cup sugar",
+            "1/2 teaspoon salt",
+            "6–8 tablespoons ice water"
+        ],
+        "filling": [
+            "6 medium apples (preferably tart, like Granny Smith)",
+            "3/4 cup sugar",
+            "2 tablespoons flour",
+            "1 teaspoon cinnamon",
+            "1/4 teaspoon nutmeg",
+            "1 tablespoon lemon juice",
+            "1 tablespoon butter"
+        ]
+    },
+    "instructions": [
+        {
+            "step": 1,
+            "step_description": "In a large bowl, mix the flour, sugar, and salt. Add the butter and blend with your hands or a pastry cutter until the mixture resembles coarse crumbs."
+        },
+        {
+            "step": 2,
+            "step_description": "Gradually add ice water, 1 tablespoon at a time, until the dough starts to come together. Divide into two portions, wrap in plastic, and refrigerate for 30 minutes."
+        },
+        {
+            "step": 3,
+            "step_description": "Peel and thinly slice the apples. Mix them with sugar, flour, cinnamon, nutmeg, and lemon juice. Let sit for 10 minutes."
+        },
+        {
+            "step": 4,
+            "step_description": "Roll out one portion of dough and place it into a pie dish. Trim the excess edges."
+        },
+        {
+            "step": 5,
+            "step_description": "Add the filling to the crust and evenly dot with pieces of butter on top."
+        },
+        {
+            "step": 6,
+            "step_description": "Roll out the second portion of dough and lay it over the filling. Crimp the edges and cut a few slits in the top to allow steam to escape."
+        },
+        {
+            "step": 7,
+            "step_description": "Bake at 375°F (190°C) for 50–60 minutes, until the crust is golden brown. If needed, cover the edges with foil to prevent over-browning."
+        },
+        {
+            "step": 8,
+            "step_description": "Let the pie cool for at least 30 minutes before serving."
+        }
+    ]
+}

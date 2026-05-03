@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Apple Pie Recipe</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/acd3d402b3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+     <header>
+            <h1><%= recipe.recipe_name %></h1>
+            <p class="author">by <%= recipe.recipe_author %></p>
+
+            <div class="rating">
+                <ul class="rating-star">
+                   <li><i class="fa-regular fa-star"></i></li>
+                   <li><i class="fa-regular fa-star"></i></li>
+                   <li><i class="fa-regular fa-star"></i></li>
+                   <li><i class="fa-regular fa-star"></i></li>
+                   <li><i class="fa-regular fa-star"></i></li>
+                </ul>
+
+                <span class="rating-count">(<%= recipe.number_of_reviews %>)</span>
+                
+            </div>
+
+            <div class="image-container">
+                <div class="recipe-image">
+                    <img src="images/1.jpg" alt="apple pie">
+                </div>
+
+                <div class="image-actions">
+                    <ul class="image-actions-icons">
+                    <li><i class="fa-solid fa-heart"></i></li>
+                    <li><i class="fa-solid fa-share-nodes"></i></li>
+                    <li><i class="fa-solid fa-print"></i></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+     </header>
+
+
+
+     <section class="main">
+        <div class="description">
+            <h2 class="main-title">Description</h2>
+            <p class="description-text">
+                <%= recipe.recipe_description %>
+            </p>
+
+        </div>
+
+        <div class="ingredients">
+            <h2 class="main-title">Ingredients</h2>
+
+            <div class="dough-ingredients">
+                <h3 class="ingredients-title">Crust</h3>
+
+                <ul class="ingredients-dough-list">
+                    <% recipe.ingredients.crust.forEach(ingredient => { %>
+                        <li> <%= ingredient %> </li>
+
+
+                    <% }) %>
+
+                </ul>
+
+
+            </div>
+
+            <div class="filling-ingredients">
+                <h3 class="ingredients-title">Filling</h3>
+
+                <ul class="ingredients-filling-list">
+                   
+                    <% recipe.ingredients.filling.forEach(ingredient => { %>
+                        <li> <%= ingredient %> </li>
+
+                    <% }) %>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+        <div class="directions">
+            <h2 class="main-title">Directions</h2>
+
+            <% recipe.instructions.forEach(object => {  %>
+
+                <li>
+                    <h4 class="directions-list-element-title"> Step <%= object.step %> </h4>
+                    <pclass="directions-list-element-text"> <%= object.step_description %> </p>
+
+                </li>
+
+                <% } ) %>
+
+        
+
+
+            </ol>
+
+        </div>
+
+        <hr>
+
+        <div class="reviews">
+            <form action="/reviews">
+                <div class="review-box">
+                    <textarea name="review" id="reviw"></textarea>
+                </div>
+
+                <div class="reviews-star">
+                    <ul class="rating-star">
+                        <li><i class="fa-regular fa-star"></i></li>
+                        <li><i class="fa-regular fa-star"></i></li>
+                        <li><i class="fa-regular fa-star"></i></li>
+                        <li><i class="fa-regular fa-star"></i></li>
+                        <li><i class="fa-regular fa-star"></i></li>
+
+                    </ul>
+
+                </div>
+
+                <div class="reviews-btn-container">
+                    <button type="submit">Send review</button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <hr>
+
+     </section>
+
+
+
+     <footer>
+        <div class="social-media">
+            <ul class="social-media-list">
+                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-square-youtube"></i></a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="contact-links">
+            <ul class="contact-links-lists">
+                <li><a href="#">About Me</a></li>
+                <li><a href="#">Contact Me</a></li>
+                <li><a href="#">Terms of Use</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="copyright">
+            <span id="copyright">2026 &#169 </span>
+
+        </div>
+
+     </footer>
+
+
+    </div>
+<script src="app.js"></script>
+
+</body>
+</html>
